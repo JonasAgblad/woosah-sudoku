@@ -26,3 +26,19 @@ a { color: var(--strong); }
 .muted { color: var(--soft); font-size: 0.9rem; }
 nav { text-align: center; margin-top: 32px; }
 nav a { margin: 0 10px; }
+
+/* Press kit */
+main.wide { max-width: 920px; }
+.icon { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 6px 20px rgba(58, 51, 44, 0.18); margin-bottom: 14px; }
+video { width: 100%; border-radius: 14px; background: var(--bg); display: block; margin-top: 8px; }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; margin: 8px 0 0; }
+.facts dt { color: var(--soft); }
+.facts dd { margin: 0; }
+.gallery { display: grid; gap: 12px; margin-top: 8px; }
+.gallery.duo { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.gallery.phone { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+.gallery img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--line); }
+@media (max-width: 520px) {
+  .facts { grid-template-columns: 1fr; gap: 0; }
+  .facts dd { margin-bottom: 10px; }
+}
